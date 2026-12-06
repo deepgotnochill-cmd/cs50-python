@@ -5,13 +5,13 @@ def multiply(x,y): return x * y
 def divide(x,y): return x / y if y != 0 else "Cannot divide by zero"
 
 while True:
-    print("\n---CALCULATOR MENU ---")
+    print("\n---CALCULATOR MENU---")
     print("1. Basic Arithmetic( + , - , * , /)")
     print("2. Log(x)")
     print("3. Sin(x)")
     print("4. Cos(x)")
     print("5. Exit")
-    choice = int(input("Enter choice: "))
+    choice = int(input("Enter choice: from (1 - 5) :  "))
     if choice == 1:
         a = float(input("Enter first number: "))
         b = float(input("Enter Second number: "))
