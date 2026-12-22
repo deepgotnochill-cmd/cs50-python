@@ -1,3 +1,4 @@
+print("hello world")
 import math
 print("1. Circle\n2. Rectangle\n3. Square")
 choice = int(input("Enter your choice (1-3):  "))
